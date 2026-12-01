@@ -1,0 +1,31 @@
+# Centro de estudio de 2º DAW · demo
+
+**Demo navegable:** https://dario4bsanroque-cell.github.io/2daw-hub/
+
+Mi aplicación para el ciclo de Desarrollo de Aplicaciones Web: una web en **PHP** que corre en XAMPP y una **app de escritorio en Python** (pywebview) que la envuelve. Reúne todo el curso en un sitio y se sincroniza con el aula virtual (Moodle) del instituto.
+
+## Qué hace
+
+- **Sincroniza con Moodle**: el alumno inicia sesión y la app descarga lo nuevo, lo coloca en la carpeta de su unidad y actualiza la agenda.
+- **Prueba y revisa ejercicios** de PHP y Laravel con casos de prueba, sin dar la solución.
+- **Agenda y plan de estudio**: clases, entregas, exámenes y un plan diario; tarjetas de repaso espaciado.
+- **Biblioteca** con todos los apuntes, actividades y ejemplos clasificados por tipo, con buscador.
+- **Panel en la barra de tareas de Windows** con la clase actual, un temporizador y lo próximo que vence.
+- **Tres temas visuales** completos, cada uno con su modo claro y oscuro y sus animaciones.
+
+## Tecnologías
+
+PHP 8 sin frameworks · JavaScript y CSS sin librerías · Python + pywebview · Node.js · Git
+
+## Sobre esta demo
+
+Son las **páginas reales de la app**, guardadas como HTML estático para que se puedan ver sin instalar nada. Como aquí no hay servidor:
+
+- lo que en la app guarda datos, abre archivos o lanza programas muestra un aviso explicando qué haría;
+- los archivos del curso (PDF, ZIP, código de los profesores) no se incluyen;
+- los datos personales (faltas y notas) se han quitado o cambiado por datos de ejemplo.
+
+El código completo es privado porque trabaja con mis datos del instituto; lo enseño con gusto en una entrevista.
+
+---
+Darío García Gallego · [Portfolio](https://dario4bsanroque-cell.github.io/)
