@@ -25,6 +25,9 @@ Mi aplicación para el ciclo de Desarrollo de Aplicaciones Web: una web en **PHP
 
 ## Tecnologías
 
+La diseñé yo y la programé con ayuda de **Claude**, la IA de Anthropic: yo decido qué hace y cómo se ve, la pruebo y la uso cada día.
+
+
 PHP 8 sin frameworks · JavaScript y CSS sin librerías · Python + pywebview · Node.js · Git
 
 ## Sobre esta demo
