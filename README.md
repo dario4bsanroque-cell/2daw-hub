@@ -1,6 +1,8 @@
 # Centro de estudio de 2º DAW · demo
 
-**Demo navegable:** https://dario4bsanroque-cell.github.io/2daw-hub/
+**[▶ Probar la demo](https://dario4bsanroque-cell.github.io/2daw-hub/menu.html)**: las páginas reales de la app, con los datos personales quitados.
+
+![La pantalla de inicio con sus tres temas visuales](capturas/temas.jpg)
 
 Mi aplicación para el ciclo de Desarrollo de Aplicaciones Web: una web en **PHP** que corre en XAMPP y una **app de escritorio en Python** (pywebview) que la envuelve. Reúne todo el curso en un sitio y se sincroniza con el aula virtual (Moodle) del instituto.
 
@@ -12,6 +14,14 @@ Mi aplicación para el ciclo de Desarrollo de Aplicaciones Web: una web en **PHP
 - **Biblioteca** con todos los apuntes, actividades y ejemplos clasificados por tipo, con buscador.
 - **Panel en la barra de tareas de Windows** con la clase actual, un temporizador y lo próximo que vence.
 - **Tres temas visuales** completos, cada uno con su modo claro y oscuro y sus animaciones.
+
+## Capturas
+
+| Inicio | Asignatura |
+|---|---|
+| ![Inicio](capturas/inicio.jpg) | ![Página de una asignatura](capturas/asignatura.jpg) |
+| **Agenda** | **Biblioteca** |
+| ![Agenda](capturas/agenda.jpg) | ![Biblioteca de apuntes](capturas/biblioteca.jpg) |
 
 ## Tecnologías
 
